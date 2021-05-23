@@ -1,3 +1,11 @@
+Advantages (beyond its architectural purity):
+* have a single place to change if something changes in the email environment. 
+* shared email templates
+* can use multiple email providers and hide complexity of dealing with them
+
+Disadvantage: 
+a single point of failure, if the mail service  goes down for any reason, you can no longer send email at all from anywhere. Running multiple instances and load balancers to direct traffic between them can in part alleviate that risk, at the cost of higher complexity.
+
 ### API:
 
 This API should only accept **_POST_** http request with below parameters in body:
